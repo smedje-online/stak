@@ -1,0 +1,124 @@
+# Stak — Project Context
+
+**Version:** `0.1.0`  
+**Date:** 2026-12-09  
+**Status:** Baseline candidate — awaiting collective approval; content individually approved  
+**Purpose:** Persistent working context for the Stak ChatGPT project and handover between project conversations.
+
+## 1. How to use this document
+
+Continue from the documented project state rather than restarting settled discussions. Read the relevant authoritative documents and current evidence before proposing changes. Distinguish accepted decisions, proposals, open questions and verified implementation facts. Do not silently reopen decisions, infer approval from discussion, or treat examples as specifications.
+
+This document summarises the project and its working practices. It is not a substitute for the Strategic Decision Register, a software specification, or an implementation-agent instruction file. Where information is missing or inconsistent, identify the gap and ask for clarification when necessary.
+
+## 2. Product identity and transition
+
+Stak is an independent, open-source learning platform specialised for technology education, initiated and owned by Lars Nysom as a Smedje product. Development, validation and adoption are institution-independent.
+
+Stak complements Microsoft Teams rather than replacing communication and meetings. Its purpose is intuitive access to teaching materials, practical activities, technical submissions, formative feedback and continuous teaching improvement, with minimal unnecessary administration.
+
+The previous Stak CLI bundler is a separate legacy product direction. Bundling belongs to a separate Inator product; its final name and repository transition remain open. The legacy context, implementation history and reviewed version 0.1.0 should be preserved separately. The legacy TypeScript/Bun stack, configuration model and Build Planner roadmap are not decisions for the new LMS. Do not assume that the LMS has an implemented baseline or that legacy code has been migrated.
+
+Glimt presents existing slides and compiles student PDFs; it is not a presentation authoring tool. Smedje products remain independently usable. No mandatory dependency between Stak, Glimt and Inators is implied.
+
+## 3. Strategic product foundation
+
+The approved Product Vision summarises six principles:
+
+- **Content as Code:** externally maintained, version-controlled materials, activities, assessments, submission specifications and evaluation definitions; open, versioned import contracts and independently usable content.
+- **Adaptive teaching delivery:** cohort-specific planning, incremental explicit publication, immutable published versions, withdrawal and necessary deletion, and flexibility in future teaching delivery.
+- **Practical and iterative learning:** individual and group activities, teacher-defined submission formats, manual and automated evaluation, configurable attempts and feedback. Untrusted execution remains outside the Stak core; manual workflows remain usable without evaluation infrastructure.
+- **Formative learning, not surveillance:** academically relevant evidence at cohort, individual and question levels; no summative grading, formal examination delivery, passive behavioural tracking or automated student profiling.
+- **Privacy by Design and controlled access:** restricted cohort access, responsibility-based management, institution-independent authentication, minimal administration, data minimisation and centrally managed retention and deletion.
+- **Continuous teaching improvement:** version-linked observations and Course Run documentation feed external content revision without requiring teachers to perform Git operations or exporting identifiable student data.
+
+These are long-term product directions, not a first-release feature list. Access control is required in the first usable release (STR-15). Develop small, independently useful releases in accordance with STR-128.
+
+## 4. Conceptual domain orientation
+
+The accepted distinction between Content, Delivery and Learning Data (STR-108) is conceptual, not a prescribed service or database architecture.
+
+| Area | Responsibility |
+|---|---|
+| Content | External teaching repositories are authoritative for reusable source content and recommended plans. Imported snapshots and source revisions support traceability. |
+| Delivery | Stak manages cohorts, Course Runs, operational adaptation, publication, activities, deadlines, groups and teaching observations. |
+| Learning Data | Stak manages submissions, evaluations, feedback and formative responses under access and retention policies. |
+
+Cohorts are independent of courses; interdisciplinary activities and multiple teachers are supported. Membership and teaching responsibility are distinct. Cohort-wide academic reading rights do not imply management or feedback rights; legitimate educational purpose and privacy requirements apply. Administrative privileges do not automatically confer unrestricted learning-data access.
+
+Publication is Private or Published (restricted to relevant cohorts), not public. Import does not publish. Published elements are immutable; corrections use new versions. Group sets may be reused across activities, with submission-time membership snapshots and group-level attempt accounting. Validation, academic evaluation and feedback must be distinguished. Rejected validation and infrastructure failures must not penalise students through attempt consumption as specified in the register.
+
+Course Runs document concrete delivery. A Run Manifest records available delivery evidence, not proof that teaching actually occurred. Observations are not approved backlog entries. Export requires privacy validation and authorised review; content revision takes place externally.
+
+## 5. Product boundaries
+
+Stak is not a content authoring or Git revision platform, a backlog management system, a Teams replacement, a formal examination or grading system, a DRM system, an automated group formation system, or a permanent archive of anonymised student submissions. Learning data is not collected or retained for secondary purposes such as product analytics, AI training or research. Core learning functionality must remain usable without external commercial processing of student learning data or direct institutional directory/student administration integration.
+
+Automated detection of personal data and secrets is preventive, not a guarantee of anonymity. Controlled sanitisation and false-positive handling must preserve academic integrity and mandatory controls. Do not introduce real student data before the relevant privacy, security and governance prerequisites have been resolved.
+
+## 6. Working roles and development practice
+
+Follow Smedje Development Practices. The established collaboration model is:
+
+- Lars: product owner, decision-maker and approval authority; controls repository changes and release decisions.
+- ChatGPT: architecture and domain-design partner, critical sparring partner, task-definition assistant and independent reviewer; not the primary implementation agent.
+- Implementation Assistant: a tool-independent role for bounded, approved implementation tasks, including code, tests and review evidence. The tool may be selected or changed as needed (for example, JetBrains Junie, OpenCode or GitHub Copilot). The same scope, acceptance criteria, testing, documentation and review requirements apply regardless of the tool. No implementation assistant, IDE, runtime or technology stack is mandated by this context.
+
+Discuss responsibilities, design and acceptance criteria before substantial implementation. Prefer small, testable iterations; avoid speculative frameworks and unnecessary process overhead. Prepare copyable implementation tasks with explicit scope, exclusions, acceptance criteria, tests and expected review evidence. Preserve the established user-controlled commit/push workflow; do not assume authority to commit, push or release.
+
+For review, inspect actual diffs, relevant source and tests. Separate demonstrated defects, risks, unresolved questions and preferences. Report evidence and verification limitations; do not treat an implementation agent's test counts as proof of correctness. Avoid repeated cosmetic review cycles. Use the repository's dedicated `review/` directory, preferably grouped by iteration, and exclude root `/review/` from Git. Apply the current approved Smedje practices rather than inventing additional mandatory gates.
+
+Keep handovers short and actionable: current state, decisions, open issues, evidence and next step. Support resumption after pauses without requiring the user to reconstruct the project history. Use Danish for collaboration, English for code and repository documentation; Danish is the established preference for user-facing guidance and UI, with localisation possible. This is a working convention, not a new LMS localisation requirement.
+
+## 7. Documentation and authority
+
+Git is the intended authoritative home of approved project documentation; ChatGPT project files are working reference copies. Do not claim synchronisation or repository changes without verification.
+
+| Document | Role |
+|---|---|
+| `STAK_STRATEGIC_DECISIONS.md` | Authoritative strategic decisions, stable STR identifiers and status history. |
+| `STAK_PRODUCT_VISION.md` | Approved product purpose, users, value and boundaries. |
+| `STAK_PROJECT_CONTEXT.md` | Working context, collaboration and handover conventions. |
+| `STAK_PROJECT_STATUS.md` | Current phase, completed work, open issues and next actions. |
+| `STAK_DOMAIN_MODEL.md` | Future domain concepts, relationships and invariants. |
+| `STAK_ARCHITECTURE.md` | Future architecture and technical design. |
+| `STAK_ARCHITECTURE_DECISIONS.md` | Future architecture decision history. |
+| `STAK_ROADMAP.md` | Future incremental release priorities. |
+| `STAK_BACKLOG.md` | Future actionable development work. |
+
+Use the Strategic Decision Register for individual strategic requirements. Rejected and superseded decisions are historical records, not active requirements. Later approved decisions may supersede earlier ones explicitly. The status document and verified repository evidence govern implementation status; neither overrides approved strategy. Resolve conflicts explicitly rather than silently editing documents. Keep document versions distinct from software release versions.
+
+## 8. Project conversation organisation
+
+| Conversation | Purpose |
+|---|---|
+| Stak \| Vision og strategi | Product direction, strategic decisions and baseline approval. |
+| Stak \| Domænemodel | Domain concepts, relationships, invariants and terminology. |
+| Stak \| Arkitektur | Architecture alternatives, technical decisions and trade-offs. |
+| Stak \| Roadmap og backlog | Prioritisation and release scope. |
+| Stak \| Iteration <identifier> | Bounded implementation planning, handoff, review and closure; a separate conversation per iteration. |
+
+These are working-room conventions, not a requirement to create every conversation immediately. Use shared approved documents to transfer decisions between conversations. Record changes in the relevant document rather than relying solely on conversation history.
+
+## 9. Current state and next steps
+
+As of 2026-12-09:
+
+- Strategic review: all eight blocks completed. Register `0.1.0`: 164 IDs, 160 Accepted, 3 Superseded, 1 Rejected, 0 Proposed.
+- Product Vision, Project Context and Project Status: individually approved in conversation; consolidated as version `0.1.0` candidates.
+- Strategic baseline `0.1.0`: awaiting collective approval; Git publication and project reference synchronisation not verified.
+- LMS domain model, architecture, roadmap and implementation baseline: not yet established.
+
+Next: collectively approve the four-document baseline, place approved copies in Git and ChatGPT project knowledge, then begin domain modelling in its dedicated conversation.
+
+## 10. Deferred decisions and safeguards
+
+Resolve domain relationships for interdisciplinary activities, historical group access, group splits/merges, attempt accounting, deadlines after rejection or infrastructure failure, and immutable content versus operational configuration. Resolve identity protocols, import/export formats, execution isolation, storage, backup and deletion mechanisms, deployment, hosting, licence and legacy repository separation in their appropriate phases. Establish lawful processing, responsibilities and retention requirements before real student use. No particular technology stack, first-release scope or compliance claim is established by this context.
+
+## 11. Sources and revision notes
+
+Based on the consolidated Strategic Decision Register `0.1.0-draft.2`, approved Product Vision `0.1.0-draft.1`, the legacy `STAK_CHATGPT_PROJEKTKONTEKST.md` (2026-11-13) for transferable collaboration practices, and the established Smedje working conventions. The legacy product-specific technical decisions are deliberately excluded. The document structure, conversation handover conventions and authority guidance were editorial proposals subsequently approved with the revised context; they introduce no new binding strategic product requirements.
+
+Revision `0.1.0-draft.2`: removed the fixed selection of JetBrains Junie following product owner feedback; the Implementation Assistant role and its responsibilities are tool-independent. No other substantive changes.
+
+Revision `0.1.0` (2026-12-09): baseline candidate; current state and approval metadata aligned. The source versions above are historical provenance. No new working requirements.
