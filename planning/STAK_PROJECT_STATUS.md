@@ -2,35 +2,35 @@
 
 **Version:** `0.1.0`\
 **Updated:** 2026-12-09\
-**Status:** Baseline candidate — awaiting collective approval; content individually approved\
-**Current phase:** Strategic baseline preparation
+**Status:** Approved — collective approval 2026-12-09\
+**Current phase:** Strategic phase closed; domain modelling preparation
 
 ## 1. Current position
 
-Stak has been redefined as an independent, open-source learning platform specialised for technology education. The strategic review is complete. The Product Vision, revised Project Context and Project Status have been approved in conversation. The four-document strategic baseline has not yet been collectively approved or published in Git.
+Stak has been redefined as an independent, open-source learning platform specialised for technology education. The strategic review is complete. The Product Vision, revised Project Context and Project Status have been approved in conversation. The four-document strategic baseline was collectively approved on 2026-12-09. Git publication remains unverified.
 
 No LMS implementation baseline, technology stack, architecture or first-release scope has been established. The strategic document version is not a software release version.
 
 ## 2. Completed work and document status
 
-| Document | Candidate version | Current approval state |
+| Document | Approved version | Current approval state |
 |---|---|---|
 | `STAK_STRATEGIC_DECISIONS.md` | 0.1.0 | All eight review blocks completed. |
 | `STAK_PRODUCT_VISION.md` | 0.1.0 | Individually approved without changes. |
 | `STAK_PROJECT_CONTEXT.md` | 0.1.0 | Individually approved after tool-independence revision. |
 | `STAK_PROJECT_STATUS.md` | 0.1.0 | Individually approved without changes. |
 
-All four documents await collective baseline approval.
+All four documents were collectively approved on 2026-12-09.
 
 The consolidated register contains 164 unique decision IDs: 160 Accepted, 3 Superseded, 1 Rejected and 0 Proposed. These are strategic directions, not implementation tasks. Access control is required in the first usable release (STR-15); development proceeds through small, independently useful releases (STR-128).
 
-Candidate document versions, approval metadata and current cross-references have been aligned. Git is the intended authoritative home; ChatGPT project files are reference copies. Publication and synchronisation have not been verified.
+Approved document versions, approval metadata and current cross-references have been aligned. Git is the intended authoritative home; ChatGPT project files are reference copies. Publication and synchronisation have not been verified.
 
 ## 3. Development phase overview
 
   Phase                                  State
   -------------------------------------- ---------------------------------------------
-  Vision and strategy                    Review complete; baseline approval pending.
+  Vision and strategy                    Complete; baseline approved.
   Domain modelling                       Not started as a dedicated phase.
   Architecture and technical decisions   Pending.
   Roadmap and backlog                    Pending.
@@ -56,12 +56,11 @@ Do not process real student data until relevant privacy, security and governance
 
 ## 5. Next actions
 
-1.  Obtain explicit collective approval of the prepared four-document strategic baseline candidate at version `0.1.0`.
-2.  Place approved documents in Git and update ChatGPT project reference copies; archive the legacy context separately and verify the resulting state.
-3.  Open `Stak | Domænemodel` and begin with shared terminology, responsibilities and relationships for Content, Delivery and Learning Data, using the approved register as the authority.
-4.  Proceed to architecture and roadmap work on the basis of reviewed domain decisions; define bounded implementation iterations only after scope and acceptance criteria are agreed.
+1.  Place approved documents in Git and update ChatGPT project reference copies; archive the legacy context separately and verify the resulting state.
+2.  Open `Stak | Domænemodel` and begin with shared terminology, responsibilities and relationships for Content, Delivery and Learning Data, using the approved register as the authority.
+3.  Proceed to architecture and roadmap work on the basis of reviewed domain decisions; define bounded implementation iterations only after scope and acceptance criteria are agreed.
 
-**Immediate next action:** collectively approve the baseline candidate. No implementation task is authorised by this document.
+**Immediate next action:** publish the approved baseline in Git, synchronise project reference copies and archive the legacy context. No implementation task is authorised by this document.
 
 ## 6. Status maintenance
 
@@ -74,3 +73,5 @@ Basis: Strategic Decision Register `0.1.0-draft.2`, Product Vision `0.1.0-draft.
 -   `0.1.0-draft.1` (2026-12-09): initial status document following approval of the revised Project Context. No repository changes or new strategic decisions.
 
 - `0.1.0` (2026-12-09): baseline candidate after individual status approval; current state, document table and next actions aligned. No repository changes or new strategic decisions.
+
+- `0.1.0` (2026-12-09): collective approval granted; strategy closed and next actions updated. Publication remains unverified.

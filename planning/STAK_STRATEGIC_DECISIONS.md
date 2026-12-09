@@ -2,7 +2,7 @@
 
 Version: `0.1.0`  
 Date: 2026-12-09  
-Status: Baseline candidate — awaiting collective approval.
+Status: Approved — collective approval 2026-12-09.
 
 ## Purpose and provenance
 
@@ -232,3 +232,5 @@ The following notes explain review boundaries; they are not additional approved 
 - `0.1.0-draft.2`: all eight review blocks completed without outstanding objections. Adds STR-126–164; STR-35 Rejected; STR-39, STR-47 and STR-48 Superseded. All remaining entries Accepted. No implementation commitment or final baseline approval implied.
 
 - `0.1.0` (2026-12-09): baseline candidate; metadata aligned with the four-document set. No decision rows changed. Collective approval pending.
+
+- `0.1.0` (2026-12-09): collective approval granted by Lars Nysom; no decision rows changed.

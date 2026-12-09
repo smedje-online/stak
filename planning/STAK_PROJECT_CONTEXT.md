@@ -2,7 +2,7 @@
 
 **Version:** `0.1.0`  
 **Date:** 2026-12-09  
-**Status:** Baseline candidate — awaiting collective approval; content individually approved  
+**Status:** Approved — collective approval 2026-12-09  
 **Purpose:** Persistent working context for the Stak ChatGPT project and handover between project conversations.
 
 ## 1. How to use this document
@@ -105,11 +105,11 @@ These are working-room conventions, not a requirement to create every conversati
 As of 2026-12-09:
 
 - Strategic review: all eight blocks completed. Register `0.1.0`: 164 IDs, 160 Accepted, 3 Superseded, 1 Rejected, 0 Proposed.
-- Product Vision, Project Context and Project Status: individually approved in conversation; consolidated as version `0.1.0` candidates.
-- Strategic baseline `0.1.0`: awaiting collective approval; Git publication and project reference synchronisation not verified.
+- Product Vision, Project Context and Project Status: individually approved in conversation; consolidated and collectively approved as version `0.1.0`.
+- Strategic baseline `0.1.0`: approved on 2026-12-09; Git publication and project reference synchronisation not verified.
 - LMS domain model, architecture, roadmap and implementation baseline: not yet established.
 
-Next: collectively approve the four-document baseline, place approved copies in Git and ChatGPT project knowledge, then begin domain modelling in its dedicated conversation.
+Next: place approved copies in Git and ChatGPT project knowledge, then begin domain modelling in its dedicated conversation.
 
 ## 10. Deferred decisions and safeguards
 
@@ -122,3 +122,5 @@ Based on the consolidated Strategic Decision Register `0.1.0-draft.2`, approved 
 Revision `0.1.0-draft.2`: removed the fixed selection of JetBrains Junie following product owner feedback; the Implementation Assistant role and its responsibilities are tool-independent. No other substantive changes.
 
 Revision `0.1.0` (2026-12-09): baseline candidate; current state and approval metadata aligned. The source versions above are historical provenance. No new working requirements.
+
+Revision `0.1.0` (2026-12-09): collective approval granted; current state updated. No new working requirements.

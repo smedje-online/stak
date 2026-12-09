@@ -2,7 +2,7 @@
 
 **Version:** `0.1.0`  
 **Date:** 2026-12-09  
-**Status:** Baseline candidate — awaiting collective approval; content individually approved  
+**Status:** Approved — collective approval 2026-12-09  
 **Strategic basis:** Stak Strategic Decision Register, `0.1.0`
 
 ## 1. Vision
@@ -108,9 +108,11 @@ These are qualitative product outcomes, not validated results or quantitative su
 | Conceptual model | STR-108, STR-114 |
 | Development strategy | STR-09, STR-15, STR-128 |
 
-The Strategic Decision Register remains authoritative for individual decisions. This vision summarises accepted directions and introduces no new binding requirements. Rejected and superseded proposals are not reinstated. Technology stack, architecture, licence selection, deployment, detailed retention periods and release scope remain unresolved. The strategic baseline is awaiting approval; this document does not establish legal compliance or claim that the described capabilities have been implemented.
+The Strategic Decision Register remains authoritative for individual decisions. This vision summarises accepted directions and introduces no new binding requirements. Rejected and superseded proposals are not reinstated. Technology stack, architecture, licence selection, deployment, detailed retention periods and release scope remain unresolved. The strategic baseline was approved on 2026-12-09; this document does not establish legal compliance or claim that the described capabilities have been implemented.
 
 ## Revision history
 
 - `0.1.0-draft.1`: individually approved without changes.
 - `0.1.0` (2026-12-09): baseline candidate; metadata and current strategic reference aligned. No substantive vision changes.
+
+- `0.1.0` (2026-12-09): collective approval granted; no substantive vision changes.
