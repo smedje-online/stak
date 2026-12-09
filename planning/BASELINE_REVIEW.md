@@ -1,25 +1,24 @@
-# Stak — Strategic baseline review
+# Baseline review — 0.2.0-rc.1
 
-Date: 2026-12-09  
-Candidate: 0.1.0  
-Outcome: ready for collective approval; not yet approved or published.
+Status: candidate; independent review and collective approval pending.
 
-## Checks
+Source: STAK_BASELINE_0.1.0-approved.zip; unchanged Git publication confirmed by product owner, not independently compared. Original archive preserved. SR-01–03.5 approvals are the revision basis.
 
-- All four canonical filenames and candidate versions aligned; individual approvals distinguished from collective approval.
-- All 164 decision rows preserved verbatim; IDs 01–164 unique and complete: 160 Accepted, 3 Superseded, 1 Rejected.
-- Product identity, institution independence, open source, Content as Code, privacy, formative learning and incremental delivery consistent across documents.
-- Publication immutability permits withdrawal and necessary deletion; delivery adaptation does not edit source content.
-- Cohort reading rights remain distinct from management/feedback responsibility and subject to legitimate purpose and privacy requirements.
-- Evaluation traceability is bounded by retention; manual workflows do not require automated infrastructure.
-- Course Run exports exclude identifiable student data; external Git revision remains separate.
-- Implementation Assistant remains tool-independent. Legacy bundler stack and release are not LMS decisions.
-- Current phase and next action aligned: collective approval, publication, then domain modelling.
+## Checks performed
 
-## Limitations and deferred work
+- 164 original decision texts preserved exactly; only eight approved historical status changes.
+- 29 new decisions, STR-165–193; 193 unique IDs, 181 Accepted, 11 Superseded, 1 Rejected.
+- Supersession references and both approved interpretation notes included.
+- Four strategic documents marked candidate; domain model not changed.
 
-No blocking contradiction identified in the four documents. Review is documentary, not legal or implementation verification. Original full conversation turns for early reconstructed decisions were not independently checked. Repository state, actual hosting, licence, deployment, privacy compliance, architecture and release scope remain unverified or undecided. Historical draft references in provenance and revision history are intentional. No new strategic decisions introduced. Final approval metadata and status next action must be updated after collective approval; no Git or project knowledge changes made.
+## Review findings / limitations
 
-## Approval and finalisation
+- STR-126 retains its original technology-education wording. Candidate adds an editorial interpretation consistent with STR-178; explicit confirmation requested rather than silently superseding it.
+- STR-10 replacement must preserve operational adaptation under STR-110; editorial reconciliation included for review.
+- Decision text transcription and cross-document semantic consistency require independent review. Automated checks establish historical preservation and counts, not semantic correctness.
+- Project Status is condensed; previous version remains in approved archive. No Git changes or project reference synchronisation performed.
+- No implementation, compliance, roadmap or production readiness claim.
 
-Lars Nysom collectively approved baseline 0.1.0 on 2026-12-09 without changes. Approval metadata and next actions were updated in the four documents; all decision rows remain unchanged. The review above records the candidate-stage findings. Git publication and project synchronisation remain unverified.
+## Next gate
+
+SR-04.3 independent review, then collective approval and publication. DM-02.7 remains paused.

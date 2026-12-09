@@ -1,77 +1,41 @@
-# Stak --- Project Status
+# Stak — Project Status
 
-**Version:** `0.1.0`\
-**Updated:** 2026-12-09\
-**Status:** Approved — collective approval 2026-12-09\
-**Current phase:** Strategic phase closed; domain modelling preparation
+**Version:** `0.2.0-rc.1`  
+**Date:** 2026-12-09  
+**Status:** Release candidate — collective approval pending
 
-## 1. Current position
+## Current phase
 
-Stak has been redefined as an independent, open-source learning platform specialised for technology education. The strategic review is complete. The Product Vision, revised Project Context and Project Status have been approved in conversation. The four-document strategic baseline was collectively approved on 2026-12-09. Git publication remains unverified.
+SR-04.2 document revision complete; SR-04.3 independent baseline review pending. Baseline 0.1.0 remains authoritative. Product owner confirms the approved archive was published unchanged in Git; no independent Git comparison performed. Project reference synchronisation remains unverified.
 
-No LMS implementation baseline, technology stack, architecture or first-release scope has been established. The strategic document version is not a software release version.
+## Completed work
 
-## 2. Completed work and document status
+SR-01, SR-02 and SR-03.1–03.5 approved. STR-165–193 individually accepted; eight supersessions and two interpretation notes approved. Candidate register: 193 IDs, 181 Accepted, 11 Superseded, 1 Rejected. No implementation or release scope approved.
 
-| Document | Approved version | Current approval state |
+## Domain handover
+
+DM-02.7 remains paused. After collective approval and publication, correct DM-01.2 (student-only Cohorts), resume DM-02.7 (external content development responsibility) and consolidate DM-02. Transfer the following temporary questions into the existing domain register, avoiding duplicates:
+
+| ID | Question | Destination |
 |---|---|---|
-| `STAK_STRATEGIC_DECISIONS.md` | 0.1.0 | All eight review blocks completed. |
-| `STAK_PRODUCT_VISION.md` | 0.1.0 | Individually approved without changes. |
-| `STAK_PROJECT_CONTEXT.md` | 0.1.0 | Individually approved after tool-independence revision. |
-| `STAK_PROJECT_STATUS.md` | 0.1.0 | Individually approved without changes. |
+| SR-OQ-01 | Access after membership or responsibility changes | DM-02 |
+| SR-OQ-02 | Identity continuity across organisational changes | DM-02 / DM-11 |
+| SR-OQ-03 | Repository references and Course relationships | DM-03 |
+| SR-OQ-04 | Content provenance and authorship metadata | DM-03 |
+| SR-OQ-05 | Immutable publication and processing changes | DM-03 / DM-04 |
+| SR-OQ-06 | Content versus configurable Delivery | DM-04 / DM-05 |
+| SR-OQ-07 | Historical group submissions access | DM-06 / DM-07 / DM-11 |
+| SR-OQ-08 | Discipline-specific submission and evaluation mechanisms | DM-07 / DM-08 |
+| SR-OQ-09 | Privacy validation of teaching observations | DM-10 / DM-11 |
+| SR-OQ-10 | Retention and deletion of longitudinal learning data | DM-11 |
 
-All four documents were collectively approved on 2026-12-09.
+Existing deferred questions remain open: interdisciplinary relationships, group splits/merges, attempt accounting and deadlines after rejection or infrastructure failure; identity protocols, content contracts, import/export formats, execution isolation, storage, backup/deletion, deployment and stack; licence, hosting, legacy repository separation, controller/processor responsibilities, lawful processing, retention and required assessments; first usable release scope and validation. Use synthetic data until privacy, security and governance prerequisites for real student data are resolved.
 
-The consolidated register contains 164 unique decision IDs: 160 Accepted, 3 Superseded, 1 Rejected and 0 Proposed. These are strategic directions, not implementation tasks. Access control is required in the first usable release (STR-15); development proceeds through small, independently useful releases (STR-128).
+## Next actions
 
-Approved document versions, approval metadata and current cross-references have been aligned. Git is the intended authoritative home; ChatGPT project files are reference copies. Publication and synchronisation have not been verified.
+Review candidate, resolve editorial reconciliation, obtain collective approval, publish in Git and synchronise project references. Then resume domain modelling. No implementation authorised.
 
-## 3. Development phase overview
+## Revision history
 
-  Phase                                  State
-  -------------------------------------- ---------------------------------------------
-  Vision and strategy                    Complete; baseline approved.
-  Domain modelling                       Not started as a dedicated phase.
-  Architecture and technical decisions   Pending.
-  Roadmap and backlog                    Pending.
-  LMS implementation and releases        No verified baseline.
-
-The legacy CLI bundler is a separate product direction. Preserve its reviewed 0.1.0 history and documentation; its final Inator name and repository transition remain open. The old TypeScript/Bun stack and Build Planner roadmap do not apply automatically to the LMS. Legacy repository and release state have not been independently verified in this status update.
-
-## 4. Open questions and safeguards
-
-  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Area                                Outstanding work
-  ----------------------------------- -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  Domain model                        Course Run and interdisciplinary activity relationships; historical access and group membership; group splits/merges; attempt accounting and deadlines after rejection or infrastructure failure; immutable content versus operational configuration.
-
-  Architecture                        Identity protocols, content contracts, import/export formats, execution isolation, storage, backup/deletion and deployment; technology stack selection.
-
-  Governance                          Open-source licence, hosting, legacy repository separation, data-controller and processor responsibilities, lawful processing, retention periods and required assessments.
-
-  Roadmap                             First usable release scope, sequencing and practical validation.
-  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-Do not process real student data until relevant privacy, security and governance prerequisites have been resolved. Use synthetic data for early development. No legal compliance or production readiness is claimed. These open questions are deferred work, not objections to the completed strategic review.
-
-## 5. Next actions
-
-1.  Place approved documents in Git and update ChatGPT project reference copies; archive the legacy context separately and verify the resulting state.
-2.  Open `Stak | Domænemodel` and begin with shared terminology, responsibilities and relationships for Content, Delivery and Learning Data, using the approved register as the authority.
-3.  Proceed to architecture and roadmap work on the basis of reviewed domain decisions; define bounded implementation iterations only after scope and acceptance criteria are agreed.
-
-**Immediate next action:** publish the approved baseline in Git, synchronise project reference copies and archive the legacy context. No implementation task is authorised by this document.
-
-## 6. Status maintenance
-
-Update this document at meaningful phase or iteration boundaries, and whenever a blocker or next action changes materially. Keep it short: current phase, completed work, evidence, unresolved issues and next action. Record detailed decisions in their authoritative documents rather than duplicating them here. Distinguish reported implementation results from independently verified evidence. Keep version and repository references current when available.
-
-## 7. Evidence and revision history
-
-Basis: Strategic Decision Register `0.1.0-draft.2`, Product Vision `0.1.0-draft.1`, Project Context `0.1.0-draft.2`, and explicit approvals in the strategy conversation. The register's decision counts were checked against its rows. Approval states reflect the conversation rather than the older draft headers. Early register entries retain the provenance limitations documented in the register.
-
--   `0.1.0-draft.1` (2026-12-09): initial status document following approval of the revised Project Context. No repository changes or new strategic decisions.
-
-- `0.1.0` (2026-12-09): baseline candidate after individual status approval; current state, document table and next actions aligned. No repository changes or new strategic decisions.
-
-- `0.1.0` (2026-12-09): collective approval granted; strategy closed and next actions updated. Publication remains unverified.
+- 0.1.0: collectively approved 2026-12-09; preserved in original archive.
+- 0.2.0-rc.1: candidate following strategic revision; no repository changes performed.

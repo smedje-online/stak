@@ -1,8 +1,8 @@
 # Stak — Strategic Decision Register
 
-Version: `0.1.0`  
+Version: `0.2.0-rc.1`  
 Date: 2026-12-09  
-Status: Approved — collective approval 2026-12-09.
+Status: Release candidate — collective approval pending.
 
 ## Purpose and provenance
 
@@ -12,7 +12,7 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 
 | ID | Status | Decision |
 |---|---|---|
-| STR-01 | Accepted | Stak is an LMS specialised for technology education. |
+| STR-01 | Superseded | Stak is an LMS specialised for technology education. |
 | STR-02 | Accepted | Complement Teams rather than replace it. |
 | STR-03 | Accepted | Move bundling functionality to a separate Inator product. |
 | STR-04 | Accepted | Retain existing material production workflows. |
@@ -21,7 +21,7 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 | STR-07 | Accepted | Smedje products remain independently usable. |
 | STR-08 | Accepted | Intuitive student navigation is a core product goal. |
 | STR-09 | Accepted | Adopt Smedje Development Practices. |
-| STR-10 | Accepted | Stak is not a content authoring platform. Teaching content is created and maintained externally. Stak supports the operational adaptation of teaching delivery without modifying the underlying source content. |
+| STR-10 | Superseded | Stak is not a content authoring platform. Teaching content is created and maintained externally. Stak supports the operational adaptation of teaching delivery without modifying the underlying source content. |
 | STR-126 | Accepted | Stak is an independently developed Smedje product initiated and owned by Lars Nysom. It is designed for technology education and is institution-independent. Development, validation and adoption are not dependent on any particular educational institution. |
 | STR-127 | Accepted | Stak aims to reduce teachers' administrative workload and avoid unnecessary duplication of work. |
 | STR-128 | Accepted | Stak is developed through small, independently useful releases. Scope is expanded incrementally based on practical teaching needs and validated experience. |
@@ -36,7 +36,7 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 | STR-14 | Accepted | Separate reusable content from concrete course offerings. |
 | STR-15 | Accepted | Include access control in the first usable release. |
 | STR-16 | Accepted | Stak supports authentication through external identity providers using open standards. |
-| STR-17 | Accepted | Both teachers and students are cohort members. |
+| STR-17 | Superseded | Both teachers and students are cohort members. |
 | STR-18 | Accepted | Minimise manual user administration. |
 | STR-19 | Accepted | Stak supports bulk import of cohort memberships from externally maintained participant lists without depending on a specific student administration system. |
 | STR-20 | Accepted | Stak is open source. |
@@ -47,13 +47,13 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 | STR-25 | Accepted | Activities need not belong exclusively to one course. |
 | STR-26 | Accepted | Maintain student lists at cohort level. |
 | STR-27 | Accepted | Multiple teachers may collaborate on activities and feedback. |
-| STR-28 | Accepted | Cohort teachers may read all published materials for that cohort. |
+| STR-28 | Superseded | Cohort teachers may read all published materials for that cohort. |
 | STR-29 | Accepted | Teachers manage only courses and activities for which they are responsible. |
-| STR-30 | Accepted | Cohort teachers may read submissions from students in their cohort, including other courses. |
+| STR-30 | Superseded | Cohort teachers may read submissions from students in their cohort, including other courses. |
 | STR-31 | Accepted | Derive access rights from membership and responsibility rather than individual permission assignments. |
 | STR-32 | Accepted | Only responsible teachers may provide feedback. |
-| STR-129 | Accepted | Teachers may read academic feedback associated with submissions from students in their cohorts. Only responsible teachers may provide or modify feedback within their area of responsibility. Access is subject to legitimate educational purposes and applicable data protection requirements. |
-| STR-130 | Accepted | Teachers may access formative assessment results for students in their cohorts across courses, subject to legitimate educational purposes and applicable data protection requirements. |
+| STR-129 | Superseded | Teachers may read academic feedback associated with submissions from students in their cohorts. Only responsible teachers may provide or modify feedback within their area of responsibility. Access is subject to legitimate educational purposes and applicable data protection requirements. |
+| STR-130 | Superseded | Teachers may access formative assessment results for students in their cohorts across courses, subject to legitimate educational purposes and applicable data protection requirements. |
 | STR-131 | Accepted | System administration is separated from teaching responsibilities. Administrative privileges do not automatically grant unrestricted access to student learning data. |
 | STR-132 | Accepted | Stak must be operationally usable without direct integration with institutional student administration systems or directories. |
 
@@ -203,7 +203,7 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 | STR-121 | Accepted | The teaching role does not itself entail responsibility for revising shared content. |
 | STR-122 | Accepted | Link observations to relevant content and its version. |
 | STR-123 | Accepted | Recording an observation does not require an improvement proposal. |
-| STR-124 | Accepted | Exclude backlog management and Git-based content revision from Stak. |
+| STR-124 | Superseded | Exclude backlog management and Git-based content revision from Stak. |
 | STR-125 | Accepted | Using teaching content does not require repository write access. |
 | STR-159 | Accepted | Stak supports continuous teaching improvement by connecting versioned teaching content, practical teaching delivery and structured teaching observations, while keeping content revision outside the platform. |
 | STR-160 | Accepted | Course Run exports support privacy validation and authorised review before being transferred to external repositories. |
@@ -212,13 +212,78 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 | STR-163 | Accepted | Stak uses openly documented, versioned content specifications and import contracts. |
 | STR-164 | Accepted | Adoption of Stak should minimise unnecessary migration of existing teaching content and disruption of established content production workflows. |
 
+## Strategic revision 0.2.0
+
+Individually approved in SR-01–03.4; collective baseline approval pending.
+
+| ID | Status | Decision |
+|---|---|---|
+| STR-165 | Accepted | Cohort Membership represents the organisational affiliation of students. Teachers are not members of Cohorts by virtue of their teaching responsibilities. |
+| STR-166 | Accepted | A user's teaching function is derived from Teaching Responsibility for a Course Run or a Learning Activity rather than from Cohort Membership. |
+| STR-167 | Accepted | Teaching Responsibility for a Course Run grants derived academic read access to its participating Cohorts, subject to legitimate educational purposes and applicable access, privacy and retention policies. Such access includes relevant published teaching materials and student learning data across Course Runs associated with those Cohorts. |
+| STR-168 | Accepted | Teaching Responsibility for an individual Learning Activity grants access required to fulfil that responsibility but does not independently grant Cohort-level academic access. |
+| STR-169 | Accepted | Derived academic access does not propagate through other Course Runs, Cohorts, teachers, students or organisational relationships. Management and feedback permissions remain restricted to the applicable Teaching Responsibility. |
+| STR-170 | Accepted | Individual learning data is associated with the student's stable user identity rather than exclusively with Cohort Membership or a particular Course Run. |
+| STR-171 | Accepted | Learning data retains its original academic and organisational context, including relevant Course Runs, activities, assessments and content versions, subject to applicable retention policies. |
+| STR-172 | Accepted | Users with Teaching Responsibility for a Course Run may access the individual learning history of its current students across previous Cohorts and Course Runs, subject to legitimate educational purposes and applicable access, privacy and retention policies. |
+| STR-173 | Accepted | Access to a student's historical learning data does not grant access to previous Cohorts, unrelated students or other academic information solely through historical associations. |
+| STR-174 | Accepted | Stak supports continuity of individual learning across changes in organisational affiliation. Such continuity does not establish a requirement for indefinite retention, automated student profiling or secondary use of learning data. |
+| STR-175 | Accepted | Stak is an independent, open-source teaching and learning platform. Its long-term product vision encompasses flexible teaching delivery, practical learning, formative feedback and continuous teaching improvement. |
+| STR-176 | Accepted | Stak's primary purpose is to support meaningful learning and effective teaching. Content management, development tools and technical integrations are means of supporting this purpose rather than independent product goals. |
+| STR-177 | Accepted | Stak is designed to support extensions that introduce additional educational capabilities, discipline-specific functionality and integrations without requiring modifications to the core product. Extensions must respect Stak's security, access control, privacy and content portability principles. Extensibility does not establish a commitment to implement any particular extension or extension framework within a specific release. |
+| STR-178 | Accepted | Stak's core domain model and general teaching and learning capabilities must not impose unnecessary restrictions based on educational discipline. Technology education serves as an initial focus for development and practical validation rather than a restriction on product applicability. |
+| STR-179 | Accepted | Stak supports discipline-specific validation, processing and evaluation of student submissions through extensible mechanisms. The core learning workflow remains usable with ordinary submissions and manual feedback without requiring discipline-specific extensions or automated evaluation infrastructure. |
+| STR-180 | Accepted | Extension mechanisms and contracts are introduced incrementally in response to concrete educational needs. Extensibility must not lead to speculative abstractions, unnecessary infrastructure or delays in delivering independently useful releases. |
+| STR-181 | Accepted | Git is the authoritative source of version-controlled teaching content, including content definitions, learning activities, formative assessments and evaluation specifications. Stak maintains imported content snapshots and manages teaching delivery and learning data independently of the source repository. |
+| STR-182 | Accepted | Stak must remain independent of specific Git hosting providers and deployment models. Organisations and independent users determine where their teaching content repositories are hosted. Git hosting is an independent infrastructure capability rather than a responsibility of the Stak core product. |
+| STR-183 | Accepted | Core content import and version traceability must not depend on proprietary Git hosting provider functionality. Provider-specific integrations may supplement core functionality through appropriate extension mechanisms. |
+| STR-184 | Accepted | The availability and integrity of already published teaching content must not depend on the continued availability of its source Git repository. This principle remains subject to applicable access restrictions, content withdrawal, licensing and deletion requirements. |
+| STR-185 | Accepted | Stak must not impose unnecessary restrictions on how organisations structure their teaching content repositories. Repository organisation and course organisation are distinct concerns. Content identification and import are governed by documented content specifications rather than an assumed one-to-one relationship between repositories and courses. |
+| STR-186 | Accepted | Content authoring, content revision and Git repository management are not responsibilities of the Stak core product. Stak preserves established external content development workflows. Any future extensions supporting content development must respect Git as the authoritative content source and the separation between content development and teaching delivery. |
+| STR-187 | Accepted | Stak supports the processing and presentation of teaching content through mechanisms that can be extended to accommodate additional content formats and educational needs. Content processing must preserve source traceability, content portability and the academic meaning of published content. |
+| STR-188 | Accepted | Stak validates imported teaching content against applicable content specifications, compatibility requirements and security constraints. Validation provides actionable diagnostics. Content that fails mandatory publication requirements must not be published until those requirements are satisfied. Successful validation does not establish academic correctness or pedagogical quality. |
+| STR-189 | Accepted | Users with appropriate Teaching Responsibility must be able to inspect imported teaching content before publication. Pre-publication inspection supports informed publication decisions without modifying the authoritative source content or making unpublished content available to students. |
+| STR-190 | Accepted | Responsibility for developing, maintaining and revising teaching content is managed outside the Stak core product. Stak does not require the representation or assignment of Content Development Responsibility as a core domain concept. |
+| STR-191 | Accepted | Authors, maintainers and developers of teaching content are not required to have user accounts in Stak. Content provenance and authorship metadata must not require a corresponding Stak user identity. |
+| STR-192 | Accepted | Content development responsibility, content authorship and external repository permissions do not independently grant access to teaching delivery or student learning data in Stak. Teaching Responsibility does not independently grant content development responsibility or external repository permissions. |
+| STR-193 | Accepted | Stak supports continuous teaching improvement through structured teaching observations and privacy-compliant export to external content development workflows. The assignment, prioritisation, approval and implementation of content improvements remain outside the responsibilities of the Stak core product. |
+
+### Supersession references (SC-01)
+
+- STR-01: replaced by STR-175, 178.
+- STR-10: replaced by STR-186.
+- STR-17: replaced by STR-165, 166.
+- STR-28: replaced by STR-167–169.
+- STR-30: replaced by STR-167–169, 172–173.
+- STR-124: replaced by STR-186, 193.
+- STR-129: replaced by STR-167–169, 172–173.
+- STR-130: replaced by STR-167–169, 172–173.
+
+### Approved interpretation notes (SC-02–03)
+
+**Academic access interpretation**
+
+Derived academic access under STR-167–173 must be interpreted in relation to current teaching responsibilities and the students covered by those responsibilities.
+
+Historical associations do not independently establish academic access. Derived read access does not confer permission to create, modify or delete feedback outside the user's applicable Teaching Responsibility.
+
+**Core product and extension boundaries**
+
+Strategic decisions assigning content authoring, content revision, Git repository management and improvement workflows to external systems describe the responsibilities of the Stak core product.
+
+These decisions do not prohibit future extensions consistent with STR-177–180, STR-181–186 and STR-190–193. They do not establish a commitment to develop such extensions.
+
+### Editorial reconciliation requiring review
+
+STR-126 remains Accepted under SC-04. Its technology education wording is read as initial development and validation focus under STR-178, not a restriction on applicability. STR-186 does not remove operational adaptation under STR-110. Confirm these interpretations in SR-04.
+
 ## Cross-cutting interpretation and deferred questions
 
 The following notes explain review boundaries; they are not additional approved decisions.
 
-- Publication: STR-38 and STR-51 prohibit overwriting published content; STR-133 permits withdrawal and necessary deletion. STR-12 describes visibility, not necessarily every lifecycle state. STR-110 permits operational adaptation, not source authoring (STR-10).
+- Publication: STR-38 and STR-51 prohibit overwriting published content; STR-133 permits withdrawal and necessary deletion. STR-12 describes visibility, not necessarily every lifecycle state. STR-110 permits operational adaptation, not source authoring (STR-186).
 - Evaluation: STR-61 establishes automated evaluation as a product capability, not a prerequisite for ordinary submissions (STR-140). STR-65 requires isolation of untrusted execution. STR-67 and STR-156 establish traceability, not indefinite retention (STR-71, STR-80).
-- Access: cohort-wide reading rights (STR-28–30, STR-129–130) differ from responsibility-based management and feedback rights (STR-29, STR-32). Legitimate purpose, applicable privacy requirements and historical group access must be resolved in the access model.
+- Access: derived academic reading rights (STR-167–173) differ from responsibility-based management and feedback rights (STR-29, STR-32). Legitimate purpose, applicable privacy requirements and historical group access must be resolved in the access model.
 - Privacy: STR-73 and STR-79 are preventive controls, not guarantees (STR-141). Controlled sanitisation and false-positive handling (STR-76, STR-143) must preserve academic integrity and mandatory controls. Rejected artefacts are not retained as learning artefacts (STR-142).
 - Course Run documentation: STR-111–112 and STR-119 specify the destination and purpose; STR-125 and STR-161 avoid mandatory teacher Git operations. STR-117 and STR-160 constrain exports. A Run Manifest records available delivery evidence; publication alone does not establish that teaching actually occurred.
 - Domain modelling: resolve Course Run and interdisciplinary activity relationships, group splits/merges, historical access, attempt accounting, deadlines after rejection or infrastructure failure, and the boundary between immutable content and configurable delivery.
@@ -234,3 +299,5 @@ The following notes explain review boundaries; they are not additional approved 
 - `0.1.0` (2026-12-09): baseline candidate; metadata aligned with the four-document set. No decision rows changed. Collective approval pending.
 
 - `0.1.0` (2026-12-09): collective approval granted by Lars Nysom; no decision rows changed.
+
+- `0.2.0-rc.1`: 193 IDs; 181 Accepted, 11 Superseded, 1 Rejected. SR-01–03.5 approved; collective approval pending.

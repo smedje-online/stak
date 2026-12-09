@@ -1,8 +1,8 @@
 # Stak — Project Context
 
-**Version:** `0.1.0`  
+**Version:** `0.2.0-rc.1`  
 **Date:** 2026-12-09  
-**Status:** Approved — collective approval 2026-12-09  
+**Status:** Release candidate — collective approval pending  
 **Purpose:** Persistent working context for the Stak ChatGPT project and handover between project conversations.
 
 ## 1. How to use this document
@@ -13,9 +13,9 @@ This document summarises the project and its working practices. It is not a subs
 
 ## 2. Product identity and transition
 
-Stak is an independent, open-source learning platform specialised for technology education, initiated and owned by Lars Nysom as a Smedje product. Development, validation and adoption are institution-independent.
+Stak is an independent, open-source extensible teaching and learning platform across educational disciplines, initially focused on technology education, initiated and owned by Lars Nysom as a Smedje product. Development, validation and adoption are institution-independent.
 
-Stak complements Microsoft Teams rather than replacing communication and meetings. Its purpose is intuitive access to teaching materials, practical activities, technical submissions, formative feedback and continuous teaching improvement, with minimal unnecessary administration.
+Stak complements Microsoft Teams rather than replacing communication and meetings. Its purpose is intuitive access to teaching materials, practical activities, submissions (including technical artefacts), formative feedback and continuous teaching improvement, with minimal unnecessary administration.
 
 The previous Stak CLI bundler is a separate legacy product direction. Bundling belongs to a separate Inator product; its final name and repository transition remain open. The legacy context, implementation history and reviewed version 0.1.0 should be preserved separately. The legacy TypeScript/Bun stack, configuration model and Build Planner roadmap are not decisions for the new LMS. Do not assume that the LMS has an implemented baseline or that legacy code has been migrated.
 
@@ -23,7 +23,7 @@ Glimt presents existing slides and compiles student PDFs; it is not a presentati
 
 ## 3. Strategic product foundation
 
-The approved Product Vision summarises six principles:
+The candidate Product Vision summarises six principles:
 
 - **Content as Code:** externally maintained, version-controlled materials, activities, assessments, submission specifications and evaluation definitions; open, versioned import contracts and independently usable content.
 - **Adaptive teaching delivery:** cohort-specific planning, incremental explicit publication, immutable published versions, withdrawal and necessary deletion, and flexibility in future teaching delivery.
@@ -33,6 +33,8 @@ The approved Product Vision summarises six principles:
 - **Continuous teaching improvement:** version-linked observations and Course Run documentation feed external content revision without requiring teachers to perform Git operations or exporting identifiable student data.
 
 These are long-term product directions, not a first-release feature list. Access control is required in the first usable release (STR-15). Develop small, independently useful releases in accordance with STR-128.
+
+Git is authoritative and hosting-provider independent. Repository organisation is distinct from Course organisation. Published snapshots remain usable without source availability, subject to applicable restrictions. Import includes validation and pre-publication inspection. Content processing and discipline-specific evaluation may evolve through incremental extensions, without speculative frameworks. External content developers need no Stak identity or academic access.
 
 ## 4. Conceptual domain orientation
 
@@ -44,7 +46,7 @@ The accepted distinction between Content, Delivery and Learning Data (STR-108) i
 | Delivery | Stak manages cohorts, Course Runs, operational adaptation, publication, activities, deadlines, groups and teaching observations. |
 | Learning Data | Stak manages submissions, evaluations, feedback and formative responses under access and retention policies. |
 
-Cohorts are independent of courses; interdisciplinary activities and multiple teachers are supported. Membership and teaching responsibility are distinct. Cohort-wide academic reading rights do not imply management or feedback rights; legitimate educational purpose and privacy requirements apply. Administrative privileges do not automatically confer unrestricted learning-data access.
+Cohorts are independent of courses; interdisciplinary activities and multiple teachers are supported. Cohort Membership represents students only. Teaching Responsibility for a Course Run grants bounded, non-transitive academic read access to participating Cohorts and current students’ individual learning history across earlier Cohorts and Course Runs. Activity responsibility alone grants no Cohort-level access. Learning data follows stable student identity and preserves original context. Read access does not imply management or feedback rights; legitimate educational purpose, privacy and retention requirements apply. Administrative privileges do not automatically confer unrestricted learning-data access.
 
 Publication is Private or Published (restricted to relevant cohorts), not public. Import does not publish. Published elements are immutable; corrections use new versions. Group sets may be reused across activities, with submission-time membership snapshots and group-level attempt accounting. Validation, academic evaluation and feedback must be distinguished. Rejected validation and infrastructure failures must not penalise students through attempt consumption as specified in the register.
 
@@ -52,7 +54,7 @@ Course Runs document concrete delivery. A Run Manifest records available deliver
 
 ## 5. Product boundaries
 
-Stak is not a content authoring or Git revision platform, a backlog management system, a Teams replacement, a formal examination or grading system, a DRM system, an automated group formation system, or a permanent archive of anonymised student submissions. Learning data is not collected or retained for secondary purposes such as product analytics, AI training or research. Core learning functionality must remain usable without external commercial processing of student learning data or direct institutional directory/student administration integration.
+Content authoring, Git hosting and revision, and backlog management are outside the core product; future extensions are not committed. Stak is not a Teams replacement, a formal examination or grading system, a DRM system, an automated group formation system, or a permanent archive of anonymised student submissions. Learning data is not collected or retained for secondary purposes such as product analytics, AI training or research. Core learning functionality must remain usable without external commercial processing of student learning data or direct institutional directory/student administration integration.
 
 Automated detection of personal data and secrets is preventive, not a guarantee of anonymity. Controlled sanitisation and false-positive handling must preserve academic integrity and mandatory controls. Do not introduce real student data before the relevant privacy, security and governance prerequisites have been resolved.
 
@@ -102,14 +104,7 @@ These are working-room conventions, not a requirement to create every conversati
 
 ## 9. Current state and next steps
 
-As of 2026-12-09:
-
-- Strategic review: all eight blocks completed. Register `0.1.0`: 164 IDs, 160 Accepted, 3 Superseded, 1 Rejected, 0 Proposed.
-- Product Vision, Project Context and Project Status: individually approved in conversation; consolidated and collectively approved as version `0.1.0`.
-- Strategic baseline `0.1.0`: approved on 2026-12-09; Git publication and project reference synchronisation not verified.
-- LMS domain model, architecture, roadmap and implementation baseline: not yet established.
-
-Next: place approved copies in Git and ChatGPT project knowledge, then begin domain modelling in its dedicated conversation.
+Baseline 0.1.0 remains authoritative; its Git publication unchanged is confirmed by the product owner, not independently verified. SR-01–03.5 approved STR-165–193 and consolidation. Candidate 0.2.0-rc.1 awaits collective review. Domain modelling is paused at DM-02.7; resume only after approval and publication, correcting DM-01.2 and consolidating DM-02. Architecture, roadmap and implementation remain unresolved.
 
 ## 10. Deferred decisions and safeguards
 
@@ -124,3 +119,5 @@ Revision `0.1.0-draft.2`: removed the fixed selection of JetBrains Junie followi
 Revision `0.1.0` (2026-12-09): baseline candidate; current state and approval metadata aligned. The source versions above are historical provenance. No new working requirements.
 
 Revision `0.1.0` (2026-12-09): collective approval granted; current state updated. No new working requirements.
+
+Revision `0.2.0-rc.1`: candidate context aligned with strategic revision; collective approval pending.
