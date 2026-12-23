@@ -1,8 +1,8 @@
 # Stak — Product Vision
 
-**Version:** `0.2.0`  
-**Date:** 2026-12-09  
-**Status:** Approved — collective approval granted 2026-12-09  
+**Version:** `0.2.1`\
+**Date:** 2026-12-23\
+**Status:** Documentation revision collectively approved on 2026-12-23. Vision approved on 2026-12-09 as part of `0.2.0`; text unchanged.\
 **Strategic basis:** Stak Strategic Decision Register, `0.2.0`
 
 ## 1. Vision

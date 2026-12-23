@@ -1,8 +1,8 @@
 # Stak — Strategic Decision Register
 
-Version: `0.2.0`  
-Date: 2026-12-09  
-Status: Approved — collective approval granted 2026-12-09.
+Version: `0.2.1`\
+Date: 2026-12-23\
+Status: Maintenance revision collectively approved on 2026-12-23; `0.2.0` remains the approved strategic baseline.
 
 ## Purpose and provenance
 
@@ -261,7 +261,7 @@ Individually approved in SR-01–03.4; collectively approved in SR-04.4 on 2026-
 - STR-129: replaced by STR-167–169, 172–173.
 - STR-130: replaced by STR-167–169, 172–173.
 
-### Approved interpretation notes (SC-02–03)
+### Approved interpretation notes (SC-02–03 and STR-42)
 
 **Academic access interpretation**
 
@@ -275,6 +275,12 @@ Strategic decisions assigning content authoring, content revision, Git repositor
 
 These decisions do not prohibit future extensions consistent with STR-177–180, STR-181–186 and STR-190–193. They do not establish a commitment to develop such extensions.
 
+**Cohort-specific supplements (STR-42)**
+
+The product owner approved the following interpretation for Publication Scope (DM-04.6) and Supplemental Content (DM-04.7):
+
+> Cohort-specific supplements refer to teaching content addressing the pedagogical needs of a particular Cohort. Such supplements do not require Cohort-specific access restrictions within a shared Course Run.
+
 ### Approved editorial reconciliation (RC-01–02)
 
 STR-126 remains Accepted under SC-04. Its technology education wording is read as initial development and validation focus under STR-178, not a restriction on applicability. STR-186 does not remove operational adaptation under STR-110. These interpretations were approved in SR-04.3.
@@ -284,6 +290,7 @@ STR-126 remains Accepted under SC-04. Its technology education wording is read a
 The following notes explain review boundaries; they are not additional approved decisions.
 
 - Publication: STR-38 and STR-51 prohibit overwriting published content; STR-133 permits withdrawal and necessary deletion. STR-12 describes visibility, not necessarily every lifecycle state. STR-110 permits operational adaptation, not source authoring (STR-186).
+- Visibility and lifecycle: STR-12 describes teaching content visibility (Private or Published). Unpublished teaching content exists independently of a Publication. Under DM-04.5, an established Publication has exactly two lifecycle states: Published and Withdrawn. Supersession is a relationship between Publications.
 - Evaluation: STR-61 establishes automated evaluation as a product capability, not a prerequisite for ordinary submissions (STR-140). STR-65 requires isolation of untrusted execution. STR-67 and STR-156 establish traceability, not indefinite retention (STR-71, STR-80).
 - Access: derived academic reading rights (STR-167–173) differ from responsibility-based management and feedback rights (STR-29, STR-32). Legitimate purpose, applicable privacy requirements and historical group access must be resolved in the access model.
 - Privacy: STR-73 and STR-79 are preventive controls, not guarantees (STR-141). Controlled sanitisation and false-positive handling (STR-76, STR-143) must preserve academic integrity and mandatory controls. Rejected artefacts are not retained as learning artefacts (STR-142).
@@ -307,3 +314,5 @@ The following notes explain review boundaries; they are not additional approved 
 - `0.2.0-rc.2` (2026-12-09): approved SR-04.3 findings incorporated; collective baseline approval pending.
 
 - `0.2.0` (2026-12-09): collective approval granted by the product owner in SR-04.4; no substantive changes from rc.2. Git publication and project reference synchronisation pending.
+
+- `0.2.1` (2026-12-23): collectively approved by the product owner following independent review. Records the approved STR-42 interpretation and clarifies STR-12 in light of DM-04.5. All decision rows and statuses are unchanged.

@@ -1,8 +1,8 @@
 # Stak — Project Context
 
-**Version:** `0.2.0`  
-**Date:** 2026-12-09  
-**Status:** Approved — collective approval granted 2026-12-09  
+**Version:** `0.2.1`\
+**Date:** 2026-12-23\
+**Status:** Maintenance revision collectively approved on 2026-12-23.\
 **Purpose:** Persistent working context for the Stak ChatGPT project and handover between project conversations.
 
 ## 1. How to use this document
@@ -26,7 +26,7 @@ Glimt presents existing slides and compiles student PDFs; it is not a presentati
 The approved Product Vision summarises six principles:
 
 - **Content as Code:** externally maintained, version-controlled materials, activities, assessments, submission specifications and evaluation definitions; open, versioned import contracts and independently usable content.
-- **Adaptive teaching delivery:** cohort-specific planning, incremental explicit publication, immutable published versions, withdrawal and necessary deletion, and flexibility in future teaching delivery.
+- **Adaptive teaching delivery:** teachers adapt the plan for each Course Run to the needs of its participating Cohorts. Publication is explicit and incremental. Published academic content is immutable, subject to withdrawal and necessary deletion.
 - **Practical and iterative learning:** individual and group activities, teacher-defined submission formats, manual and automated evaluation, configurable attempts and feedback. Untrusted execution remains outside the Stak core; manual workflows remain usable without evaluation infrastructure.
 - **Formative learning, not surveillance:** academically relevant evidence at cohort, individual and question levels; no summative grading, formal examination delivery, passive behavioural tracking or automated student profiling.
 - **Privacy by Design and controlled access:** restricted cohort access, responsibility-based management, institution-independent authentication, minimal administration, data minimisation and centrally managed retention and deletion.
@@ -50,7 +50,11 @@ Cohorts are independent of courses; interdisciplinary activities and multiple te
 
 Derived academic access is bounded by current Teaching Responsibility and the students covered by that responsibility. Historical Cohort Membership does not independently establish access to former students.
 
-Publication is Private or Published (restricted to relevant cohorts), not public. Import does not publish. Published elements are immutable; corrections use new versions. Group sets may be reused across activities, with submission-time membership snapshots and group-level attempt accounting. Validation, academic evaluation and feedback must be distinguished. Rejected validation and infrastructure failures must not penalise students through attempt consumption as specified in the register.
+STR-12 describes teaching content visibility (Private or Published). Import does not publish. Unpublished teaching content exists independently of a Publication. An established Publication has two lifecycle states: Published and Withdrawn (DM-04.5). Published academic content is immutable. Corrections require a new Publication; supersession is a relationship between Publications.
+
+Publication applies to the Course Run (DM-04.6). Students in all participating Cohorts may access published content subject to academic access, privacy and retention rules. A supplement may address one Cohort’s needs without restricting access to that Cohort (STR-42, DM-04.7).
+
+Group sets may be reused across activities, with submission-time membership snapshots and group-level attempt accounting. Validation, academic evaluation and feedback must be distinguished. Rejected validation and infrastructure failures must not penalise students through attempt consumption as specified in the register.
 
 Course Runs document concrete delivery. A Run Manifest records available delivery evidence, not proof that teaching actually occurred. Observations are not approved backlog entries. Export requires privacy validation and authorised review; content revision takes place externally.
 
@@ -68,6 +72,8 @@ Follow Smedje Development Practices. The established collaboration model is:
 - ChatGPT: architecture and domain-design partner, critical sparring partner, task-definition assistant and independent reviewer; not the primary implementation agent.
 - Implementation Assistant: a tool-independent role for bounded, approved implementation tasks, including code, tests and review evidence. The tool may be selected or changed as needed (for example, JetBrains Junie, OpenCode or GitHub Copilot). The same scope, acceptance criteria, testing, documentation and review requirements apply regardless of the tool. No implementation assistant, IDE, runtime or technology stack is mandated by this context.
 
+OpenCode served as the implementation assistant for documentation consolidation. The role remains tool-independent.
+
 Discuss responsibilities, design and acceptance criteria before substantial implementation. Prefer small, testable iterations; avoid speculative frameworks and unnecessary process overhead. Prepare copyable implementation tasks with explicit scope, exclusions, acceptance criteria, tests and expected review evidence. Preserve the established user-controlled commit/push workflow; do not assume authority to commit, push or release.
 
 For review, inspect actual diffs, relevant source and tests. Separate demonstrated defects, risks, unresolved questions and preferences. Report evidence and verification limitations; do not treat an implementation agent's test counts as proof of correctness. Avoid repeated cosmetic review cycles. Use the repository's dedicated `review/` directory, preferably grouped by iteration, and exclude root `/review/` from Git. Apply the current approved Smedje practices rather than inventing additional mandatory gates.
@@ -84,7 +90,7 @@ Git is the intended authoritative home of approved project documentation; ChatGP
 | `STAK_PRODUCT_VISION.md` | Approved product purpose, users, value and boundaries. |
 | `STAK_PROJECT_CONTEXT.md` | Working context, collaboration and handover conventions. |
 | `STAK_PROJECT_STATUS.md` | Current phase, completed work, open issues and next actions. |
-| `STAK_DOMAIN_MODEL.md` | Future domain concepts, relationships and invariants. |
+| `STAK_DOMAIN_MODEL.md` | Domain decisions, concepts, relationships, invariants, open questions and modelling work plan. |
 | `STAK_ARCHITECTURE.md` | Future architecture and technical design. |
 | `STAK_ARCHITECTURE_DECISIONS.md` | Future architecture decision history. |
 | `STAK_ROADMAP.md` | Future incremental release priorities. |
@@ -106,7 +112,9 @@ These are working-room conventions, not a requirement to create every conversati
 
 ## 9. Current state and next steps
 
-Baseline 0.2.0 was collectively approved on 2026-12-09 and supersedes baseline 0.1.0. Git publication and project reference synchronisation of 0.2.0 remain pending. Unchanged Git publication of 0.1.0 was confirmed by the product owner, not independently verified. SR-01–03.5 approved STR-165–193 and consolidation. The approved baseline incorporates the approved SR-04.3 findings. Domain modelling is paused at DM-02.7; resume only after approval and publication, correcting DM-01.2 and consolidating DM-02. Architecture, roadmap and implementation remain unresolved.
+Strategic baseline `0.2.0` supersedes `0.1.0`. It was collectively approved on 2026-12-09 and published in Git. FIND-01 synchronised the tracked documents with the approved archive. Collective approval of documentation revision `0.2.1` closed FIND-02 on 2026-12-23. External ChatGPT project reference synchronisation remains pending.
+
+The product owner collectively approved DM-01 through DM-04. The published [domain model](STAK_DOMAIN_MODEL.md) is `0.1.0-draft.4`. DM-05 — Learning Activities is the next modelling block. Architecture, roadmap and LMS implementation remain pending. See [Project Status](STAK_PROJECT_STATUS.md) for publication evidence and next actions.
 
 ## 10. Deferred decisions and safeguards
 
@@ -127,3 +135,7 @@ Revision `0.2.0-rc.1`: candidate context aligned with strategic revision; collec
 - `0.2.0-rc.2` (2026-12-09): approved SR-04.3 findings incorporated; collective baseline approval pending.
 
 - `0.2.0` (2026-12-09): collective approval granted by the product owner in SR-04.4; no substantive changes from rc.2. Git publication and project reference synchronisation pending.
+
+- `0.2.1` (2026-12-23): collectively approved by the product owner following independent review. Updated publication terminology, collaboration history and modelling progress through DM-04.
+
+Historical provenance: the product owner confirmed unchanged Git publication of `0.1.0`; no independent comparison was performed. SR-01–03.5 approved STR-165–193 and consolidation. Baseline `0.2.0` incorporated the approved SR-04.3 findings.
