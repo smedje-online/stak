@@ -1,12 +1,14 @@
 # Stak — Strategic Decision Register
 
-Version: `0.2.0-rc.1`  
+Version: `0.2.0`  
 Date: 2026-12-09  
-Status: Release candidate — collective approval pending.
+Status: Approved — collective approval granted 2026-12-09.
 
 ## Purpose and provenance
 
 This register concerns the new Stak LMS, not the legacy bundler. It consolidates draft.1 and the eight approved strategic review blocks. Accepted denotes an agreed strategic direction; Rejected denotes an excluded proposal; Superseded denotes a replaced decision. IDs remain stable. These decisions are not release commitments or a development backlog. Early entries STR-01–71 originated in a reconstruction from conversation summaries in draft.1; the subsequent review approved the register's treatment, but the original full turns have not been independently verified here.
+
+The revision from baseline 0.1.0 incorporates the approved strategic decisions STR-165–193 and the consolidation outcomes from SR-01–03.5. Collective approval of baseline 0.2.0 was granted by the product owner on 2026-12-09.
 
 ## Product identity and principles
 
@@ -214,7 +216,7 @@ This register concerns the new Stak LMS, not the legacy bundler. It consolidates
 
 ## Strategic revision 0.2.0
 
-Individually approved in SR-01–03.4; collective baseline approval pending.
+Individually approved in SR-01–03.4; collectively approved in SR-04.4 on 2026-12-09.
 
 | ID | Status | Decision |
 |---|---|---|
@@ -273,9 +275,9 @@ Strategic decisions assigning content authoring, content revision, Git repositor
 
 These decisions do not prohibit future extensions consistent with STR-177–180, STR-181–186 and STR-190–193. They do not establish a commitment to develop such extensions.
 
-### Editorial reconciliation requiring review
+### Approved editorial reconciliation (RC-01–02)
 
-STR-126 remains Accepted under SC-04. Its technology education wording is read as initial development and validation focus under STR-178, not a restriction on applicability. STR-186 does not remove operational adaptation under STR-110. Confirm these interpretations in SR-04.
+STR-126 remains Accepted under SC-04. Its technology education wording is read as initial development and validation focus under STR-178, not a restriction on applicability. STR-186 does not remove operational adaptation under STR-110. These interpretations were approved in SR-04.3.
 
 ## Cross-cutting interpretation and deferred questions
 
@@ -301,3 +303,7 @@ The following notes explain review boundaries; they are not additional approved 
 - `0.1.0` (2026-12-09): collective approval granted by Lars Nysom; no decision rows changed.
 
 - `0.2.0-rc.1`: 193 IDs; 181 Accepted, 11 Superseded, 1 Rejected. SR-01–03.5 approved; collective approval pending.
+
+- `0.2.0-rc.2` (2026-12-09): approved SR-04.3 findings incorporated; collective baseline approval pending.
+
+- `0.2.0` (2026-12-09): collective approval granted by the product owner in SR-04.4; no substantive changes from rc.2. Git publication and project reference synchronisation pending.

@@ -1,9 +1,9 @@
 # Stak — Product Vision
 
-**Version:** `0.2.0-rc.1`  
+**Version:** `0.2.0`  
 **Date:** 2026-12-09  
-**Status:** Release candidate — collective approval pending  
-**Strategic basis:** Stak Strategic Decision Register, `0.2.0-rc.1`
+**Status:** Approved — collective approval granted 2026-12-09  
+**Strategic basis:** Stak Strategic Decision Register, `0.2.0`
 
 ## 1. Vision
 
@@ -51,7 +51,7 @@ Teachers adapt the recommended plan to the progression of a concrete cohort. Mat
 
 ### Practical and iterative learning
 
-Learning activities support individual and group work, optional or required submissions, and teacher-defined submission formats, including technical artefacts such as container images. Manual and automated evaluation can be combined with feedback and configurable submission attempts. Untrusted workloads execute outside the Stak core. Ordinary submissions and manual feedback remain usable without automated evaluation infrastructure.
+Learning activities support individual and group work, optional or required submissions, and teacher-defined submission formats, including technical artefacts such as container images. Manual and automated evaluation can be combined with feedback and configurable submission attempts. Untrusted workloads execute outside the Stak core. Ordinary submissions and manual feedback remain available without requiring discipline-specific extensions or automated evaluation infrastructure. Discipline-specific processing and evaluation capabilities evolve incrementally in response to concrete educational needs.
 
 ### Formative learning, not surveillance
 
@@ -62,6 +62,8 @@ Formative assessments and evaluation results help students reflect on their lear
 Published content is restricted to relevant cohorts. Access follows membership, teaching responsibility, legitimate educational purposes and applicable data protection requirements. Stak minimises manual user administration and supports institution-independent identity management.
 
 Cohort Membership is for students; Teaching Responsibility determines teacher access. Course Run responsibility grants bounded, non-transitive academic read access, including current students’ individual learning history across previous Cohorts and Course Runs. Activity responsibility alone grants no Cohort-level access. Learning data follows stable student identity and retains original context. Historical associations grant no additional access or feedback write rights.
+
+Derived academic access is bounded by current Teaching Responsibility and the students covered by that responsibility. Historical Cohort Membership does not independently establish access to former students.
 
 Learning data is retained only for legitimate purposes within defined retention policies, with centrally managed deletion. Automated detection of personal data and secrets is a preventive control, not a guarantee of anonymisation. Core learning functionality remains usable without external commercial processing of student learning data. Learning data is not collected or retained for secondary purposes such as product analytics, AI model training or research.
 
@@ -136,3 +138,7 @@ The Strategic Decision Register remains authoritative for individual decisions. 
 - `0.1.0` (2026-12-09): collective approval granted; no substantive vision changes.
 
 - `0.2.0-rc.1`: revised vision and development strategy; collective approval pending.
+
+- `0.2.0-rc.2` (2026-12-09): approved SR-04.3 findings incorporated; collective baseline approval pending.
+
+- `0.2.0` (2026-12-09): collective approval granted by the product owner in SR-04.4; no substantive changes from rc.2. Git publication and project reference synchronisation pending.

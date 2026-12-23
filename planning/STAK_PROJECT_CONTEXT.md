@@ -1,8 +1,8 @@
 # Stak — Project Context
 
-**Version:** `0.2.0-rc.1`  
+**Version:** `0.2.0`  
 **Date:** 2026-12-09  
-**Status:** Release candidate — collective approval pending  
+**Status:** Approved — collective approval granted 2026-12-09  
 **Purpose:** Persistent working context for the Stak ChatGPT project and handover between project conversations.
 
 ## 1. How to use this document
@@ -23,7 +23,7 @@ Glimt presents existing slides and compiles student PDFs; it is not a presentati
 
 ## 3. Strategic product foundation
 
-The candidate Product Vision summarises six principles:
+The approved Product Vision summarises six principles:
 
 - **Content as Code:** externally maintained, version-controlled materials, activities, assessments, submission specifications and evaluation definitions; open, versioned import contracts and independently usable content.
 - **Adaptive teaching delivery:** cohort-specific planning, incremental explicit publication, immutable published versions, withdrawal and necessary deletion, and flexibility in future teaching delivery.
@@ -47,6 +47,8 @@ The accepted distinction between Content, Delivery and Learning Data (STR-108) i
 | Learning Data | Stak manages submissions, evaluations, feedback and formative responses under access and retention policies. |
 
 Cohorts are independent of courses; interdisciplinary activities and multiple teachers are supported. Cohort Membership represents students only. Teaching Responsibility for a Course Run grants bounded, non-transitive academic read access to participating Cohorts and current students’ individual learning history across earlier Cohorts and Course Runs. Activity responsibility alone grants no Cohort-level access. Learning data follows stable student identity and preserves original context. Read access does not imply management or feedback rights; legitimate educational purpose, privacy and retention requirements apply. Administrative privileges do not automatically confer unrestricted learning-data access.
+
+Derived academic access is bounded by current Teaching Responsibility and the students covered by that responsibility. Historical Cohort Membership does not independently establish access to former students.
 
 Publication is Private or Published (restricted to relevant cohorts), not public. Import does not publish. Published elements are immutable; corrections use new versions. Group sets may be reused across activities, with submission-time membership snapshots and group-level attempt accounting. Validation, academic evaluation and feedback must be distinguished. Rejected validation and infrastructure failures must not penalise students through attempt consumption as specified in the register.
 
@@ -104,7 +106,7 @@ These are working-room conventions, not a requirement to create every conversati
 
 ## 9. Current state and next steps
 
-Baseline 0.1.0 remains authoritative; its Git publication unchanged is confirmed by the product owner, not independently verified. SR-01–03.5 approved STR-165–193 and consolidation. Candidate 0.2.0-rc.1 awaits collective review. Domain modelling is paused at DM-02.7; resume only after approval and publication, correcting DM-01.2 and consolidating DM-02. Architecture, roadmap and implementation remain unresolved.
+Baseline 0.2.0 was collectively approved on 2026-12-09 and supersedes baseline 0.1.0. Git publication and project reference synchronisation of 0.2.0 remain pending. Unchanged Git publication of 0.1.0 was confirmed by the product owner, not independently verified. SR-01–03.5 approved STR-165–193 and consolidation. The approved baseline incorporates the approved SR-04.3 findings. Domain modelling is paused at DM-02.7; resume only after approval and publication, correcting DM-01.2 and consolidating DM-02. Architecture, roadmap and implementation remain unresolved.
 
 ## 10. Deferred decisions and safeguards
 
@@ -121,3 +123,7 @@ Revision `0.1.0` (2026-12-09): baseline candidate; current state and approval me
 Revision `0.1.0` (2026-12-09): collective approval granted; current state updated. No new working requirements.
 
 Revision `0.2.0-rc.1`: candidate context aligned with strategic revision; collective approval pending.
+
+- `0.2.0-rc.2` (2026-12-09): approved SR-04.3 findings incorporated; collective baseline approval pending.
+
+- `0.2.0` (2026-12-09): collective approval granted by the product owner in SR-04.4; no substantive changes from rc.2. Git publication and project reference synchronisation pending.
